@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.jvti.farsiterm</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Farsi Terminal</name>
+  <name xml:lang="fa">ترمینال فارسی</name>
+  <summary>Terminal emulator with full right-to-left text support</summary>
+  <summary xml:lang="fa">شبیه‌ساز ترمینال با پشتیبانی کامل از نوشتار راست‌به‌چپ</summary>
+  <developer id="io.github.jvti">
+    <name>Javad Taati</name>
+  </developer>
+  <description>
+    <p>
+      FarsiTerm is a GTK4/libadwaita terminal emulator that draws Persian and
+      other right-to-left text correctly: letters are shaped and joined, and
+      mixed right-to-left and left-to-right lines keep their proper order.
+    </p>
+    <ul>
+      <li>Bidirectional (RTL/LTR) rendering with Persian shaping</li>
+      <li>Profiles and color schemes</li>
+      <li>Tabs, find and clickable hyperlinks</li>
+      <li>Editable keyboard shortcuts</li>
+      <li>"Open in FarsiTerm" in the Files context menu</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.jvti.farsiterm.desktop</launchable>
+  <provides>
+    <binary>farsiterm</binary>
+  </provides>
+  <categories>
+    <category>System</category>
+    <category>TerminalEmulator</category>
+  </categories>
+  <keywords>
+    <keyword>terminal</keyword>
+    <keyword>shell</keyword>
+    <keyword>persian</keyword>
+    <keyword>farsi</keyword>
+    <keyword>rtl</keyword>
+  </keywords>
+  <url type="homepage">https://github.com/jvti/farsiterm</url>
+  <url type="bugtracker">https://github.com/jvti/farsiterm/issues</url>
+  <url type="vcs-browser">https://github.com/jvti/farsiterm</url>
+  <content_rating type="oars-1.1"/>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+  </supports>
+  <releases>
+    <release version="2.0" date="2026-12-25"/>
+  </releases>
+</component>

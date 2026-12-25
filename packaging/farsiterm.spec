@@ -1,13 +1,15 @@
 Name:           farsiterm
 Version:        2.0
-Release:        13%{?dist}
+Release:        14%{?dist}
 Summary:        Terminal emulator with full right-to-left (Persian) text support
 License:        GPL-3.0-or-later
+URL:            https://github.com/jvti/farsiterm
 BuildArch:      noarch
 Source0:        %{name}-%{version}.tar.gz
 
 BuildRequires:  python3-devel
 BuildRequires:  desktop-file-utils
+BuildRequires:  appstream
 Requires:       python3
 Requires:       python3-gobject
 Requires:       python3-cairo
@@ -35,20 +37,27 @@ install -pm 0644 main.py prefs.py settings.py view.py vt.py %{buildroot}%{_datad
 install -Dpm 0755 packaging/farsiterm.sh %{buildroot}%{_bindir}/%{name}
 install -Dpm 0644 packaging/farsiterm-nautilus.py %{buildroot}%{_datadir}/nautilus-python/extensions/farsiterm-nautilus.py
 install -Dpm 0644 packaging/io.github.jvti.farsiterm.desktop %{buildroot}%{_datadir}/applications/io.github.jvti.farsiterm.desktop
+install -Dpm 0644 packaging/io.github.jvti.farsiterm.metainfo.xml %{buildroot}%{_metainfodir}/io.github.jvti.farsiterm.metainfo.xml
 %py_byte_compile %{python3} %{buildroot}%{_datadir}/%{name}
 
 %check
 desktop-file-validate %{buildroot}%{_datadir}/applications/io.github.jvti.farsiterm.desktop
+appstreamcli validate --no-net %{buildroot}%{_metainfodir}/io.github.jvti.farsiterm.metainfo.xml
 
 %files
+%license LICENSE
 %{_bindir}/%{name}
 %{_datadir}/%{name}/
 %{_datadir}/applications/io.github.jvti.farsiterm.desktop
+%{_metainfodir}/io.github.jvti.farsiterm.metainfo.xml
 %dir %{_datadir}/nautilus-python
 %dir %{_datadir}/nautilus-python/extensions
 %{_datadir}/nautilus-python/extensions/farsiterm-nautilus.py
 
 %changelog
+* Fri Dec 25 2026 javad <jtaati96@gmail.com> - 2.0-14
+- Add license file and AppStream metainfo; build on Fedora COPR
+
 * Fri Dec 25 2026 javad <jtaati96@gmail.com> - 2.0-13
 - Rename app ID to io.github.jvti.farsiterm
 
