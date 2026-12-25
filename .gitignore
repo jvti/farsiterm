@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.bak*
+.sw?
+*.swp
+backup-before-gnome/
+dist/

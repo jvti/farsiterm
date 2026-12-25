@@ -1,0 +1,19 @@
+[Desktop Entry]
+Type=Application
+Name=Farsi Terminal
+Name[fa]=ترمینال فارسی
+Comment=Terminal emulator with full right-to-left (Persian) text support
+Comment[fa]=شبیه‌ساز ترمینال با پشتیبانی کامل از نوشتار راست‌به‌چپ
+Exec=farsiterm
+Icon=utilities-terminal
+Terminal=false
+Categories=System;TerminalEmulator;
+Keywords=terminal;shell;persian;farsi;rtl;
+StartupNotify=true
+StartupWMClass=io.github.farsiterm
+Actions=new-window;
+
+[Desktop Action new-window]
+Name=New Window
+Name[fa]=پنجرهٔ جدید
+Exec=farsiterm
