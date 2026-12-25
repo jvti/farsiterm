@@ -1,6 +1,6 @@
 Name:           farsiterm
 Version:        2.0
-Release:        12%{?dist}
+Release:        13%{?dist}
 Summary:        Terminal emulator with full right-to-left (Persian) text support
 License:        GPL-3.0-or-later
 BuildArch:      noarch
@@ -49,6 +49,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/io.github.jvti.farsit
 %{_datadir}/nautilus-python/extensions/farsiterm-nautilus.py
 
 %changelog
+* Fri Dec 25 2026 javad <jtaati96@gmail.com> - 2.0-13
+- Rename app ID to io.github.jvti.farsiterm
+
 * Tue Nov 03 2026 javad <jtaati96@gmail.com> - 2.0-12
 - Leading digits and English punctuation of typed Persian text move right with it; only prompts and vim line numbers stay put
 
