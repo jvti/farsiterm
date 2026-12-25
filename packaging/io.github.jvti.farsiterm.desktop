@@ -10,7 +10,7 @@ Terminal=false
 Categories=System;TerminalEmulator;
 Keywords=terminal;shell;persian;farsi;rtl;
 StartupNotify=true
-StartupWMClass=io.github.farsiterm
+StartupWMClass=io.github.jvti.farsiterm
 Actions=new-window;
 
 [Desktop Action new-window]

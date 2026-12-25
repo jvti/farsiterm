@@ -34,16 +34,16 @@ install -d %{buildroot}%{_datadir}/%{name}
 install -pm 0644 main.py prefs.py settings.py view.py vt.py %{buildroot}%{_datadir}/%{name}/
 install -Dpm 0755 packaging/farsiterm.sh %{buildroot}%{_bindir}/%{name}
 install -Dpm 0644 packaging/farsiterm-nautilus.py %{buildroot}%{_datadir}/nautilus-python/extensions/farsiterm-nautilus.py
-install -Dpm 0644 packaging/io.github.farsiterm.desktop %{buildroot}%{_datadir}/applications/io.github.farsiterm.desktop
+install -Dpm 0644 packaging/io.github.jvti.farsiterm.desktop %{buildroot}%{_datadir}/applications/io.github.jvti.farsiterm.desktop
 %py_byte_compile %{python3} %{buildroot}%{_datadir}/%{name}
 
 %check
-desktop-file-validate %{buildroot}%{_datadir}/applications/io.github.farsiterm.desktop
+desktop-file-validate %{buildroot}%{_datadir}/applications/io.github.jvti.farsiterm.desktop
 
 %files
 %{_bindir}/%{name}
 %{_datadir}/%{name}/
-%{_datadir}/applications/io.github.farsiterm.desktop
+%{_datadir}/applications/io.github.jvti.farsiterm.desktop
 %dir %{_datadir}/nautilus-python
 %dir %{_datadir}/nautilus-python/extensions
 %{_datadir}/nautilus-python/extensions/farsiterm-nautilus.py

@@ -17,7 +17,7 @@ import view as termview  # noqa: E402
 from settings import ACTIONS, EXTRA_ACCELS, Settings  # noqa: E402
 from view import TerminalView  # noqa: E402
 
-APP_ID = 'io.github.farsiterm'
+APP_ID = 'io.github.jvti.farsiterm'
 VERSION = '2.0'
 APP_NAME = 'Farsi Terminal'
 
